@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to My Website | Emmanuel Mose</title>
+  <meta name="description" content="Personal website of Emmanuel Mose, showcasing projects, skills, and contact information. Built with semantic HTML5, accessibility, and SEO best practices." />
+  <meta name="keywords" content="Emmanuel Mose, portfolio, web developer, projects, contact" />
+  <meta name="author" content="Emmanuel Mose" />
+
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Emmanuel Mose</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about" title="Learn more about me">About</a></li>
+        <li><a href="#projects" title="See my projects">Projects</a></li>
+        <li><a href="#contact" title="Get in touch with me">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! My name is Emmanuel Mose. I am a computer science student passionate about
+        web development, backend systems, and system analysis.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>Hotel Management System</h3>
+        <p>
+          A full-stack application with booking, payment, and support ticket features.
+          Built using React, Express, and PostgreSQL.
+        </p>
+      </article>
+      <article>
+        <h3>Portfolio Website</h3>
+        <p>
+          A responsive, SEO-optimized personal website built with semantic HTML5 and CSS.
+        </p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post" aria-label="Contact form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Emmanuel Mose. All rights reserved.</p>
+  </footer>
+</body>
+</html>
